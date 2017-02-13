@@ -1,2 +1,3 @@
-Hardware
-Software
+- Hardware
+- Software
+- JavaCard
