@@ -1,2 +1,2 @@
 - REINER SCT cyberJack RFID standard
-- NXP JCOP J3D (ATR `3B 89 80 01 4A 43 4F 50 32 34 32 52 32 4A `)
+- NXP JCOP J3D (ATR `3B 89 80 01 4A 43 4F 50 32 34 32 52 32 4A `) [http://ludovic.rousseau.free.fr/softwares/pcsc-tools/smartcard_list.txt](src)
