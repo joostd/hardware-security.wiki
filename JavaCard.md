@@ -4,8 +4,7 @@ Getting started
 
 Get the [Java Card Development Kit 2.2.1](http://www.oracle.com/technetwork/java/javasebusiness/downloads/java-archive-downloads-javame-419430.html#java_card_kit-2.2.1-oth-JPR).
 
-    unzip `java_card_kit-2_2_1-linux-dom.zip`
-
+    unzip java_card_kit-2_2_1-linux-dom.zip
     export JAVA_HOME=$(/usr/libexec/java_home)
 
 # Simulator
