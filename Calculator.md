@@ -29,6 +29,7 @@ Javacard used: NXP JCOP J3D (ATR 3B 89 80 01 4A 43 4F 50 32 34 32 52 32 4A)
 	$ wget -q https://www.cs.ru.nl/E.Poll/hw/samples/CalcApplet.zip
 	$ unzip -q CalcApplet.zip CalcApplet/src/applet/CalcApplet.java
 	$ wget -q https://github.com/martinpaljak/oracle_javacard_sdks/archive/master.zip
+	$ unzip -q master.zip
 	$ javac -source 1.3 -target 1.1 -cp oracle_javacard_sdks-master/jc221_kit/lib/api.jar CalcApplet/src/applet/CalcApplet.java 
 	warning: [options] bootstrap class path not set in conjunction with -source 1.3
 	warning: [options] source value 1.3 is obsolete and will be removed in a future release
